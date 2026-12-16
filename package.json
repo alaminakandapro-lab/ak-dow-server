@@ -4,7 +4,7 @@
   "main": "server.js",
   "scripts": { "start": "node server.js" },
   "dependencies": {
-    "【entity-express¦canonical_name=express】": "^4.18.2",
+    "【express】": "^4.18.2",
     "cors": "^2.8.5"
   }
 }
